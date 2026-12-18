@@ -1,4 +1,4 @@
-FROM node:24.15.0-trixie@sha256:83bd9709839251476a4caa7b5a7139d5ca372affcd35eccac688b04aa0e93667
+FROM node:26.15.1-trixie@sha256:f7efbd697621b9f37c18767f5e02f116b2301818fb967b56ee7c049fa5d64be4
 
 # renovate: datasource=ruby-version depName=ruby
 ENV RUBY_VERSION=4.0.5
